@@ -130,7 +130,7 @@ lectureController.getLecture = async(req, res) => {
     }
 };
 
-lectureController.checkItemListStork = async(itemList) => {
+lectureController.checkItemListStock = async(itemList) => {
     const insufficientStockItems = [];
 
     await Promise.all(itemList.map(async(item) => {

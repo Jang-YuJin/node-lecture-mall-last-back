@@ -61,6 +61,11 @@ const orderSchema = Schema({
         txtbkPrice: {
             type: Number,
             required: true
+        },
+        status: {
+            type: String,
+            enum: ['preparing', 'shipping', 'delivered', 'refund'],
+            default: 'preparing'
         }
     }]
 }, {timestamps: true});
